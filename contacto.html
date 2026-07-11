@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto | Dulces Sueños Pijamas</title>
+<meta name="description" content="Escríbenos por WhatsApp, correo o el formulario de contacto. Estamos para ayudarte con tu pedido.">
+<link rel="canonical" href="https://dulcessuenospijamas.com/contacto.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="loader" aria-hidden="true"><div class="loader__hilo"></div></div>
+
+<header class="header">
+  <div class="container header__barra">
+    <a href="index.html" class="logo">Dulces Sueños<span>Pijamas</span></a>
+    <nav class="nav-principal" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a><a href="categoria.html?cat=mujer">Mujer</a><a href="categoria.html?cat=hombre">Hombre</a>
+      <a href="categoria.html?cat=ninos">Niños</a><a href="categoria.html?cat=ofertas">Ofertas</a><a href="nosotros.html">Nosotros</a><a href="contacto.html" class="activo">Contacto</a>
+    </nav>
+    <div class="header__acciones">
+      <button class="icono-btn" data-accion="buscar" aria-label="Buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <a href="wishlist.html" class="icono-btn" aria-label="Lista de deseos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg><span class="badge" data-contador="wishlist" style="display:none;">0</span></a>
+      <a href="#" class="icono-btn" data-accion="abrir-carrito" aria-label="Carrito de compras"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="badge" data-contador="carrito" style="display:none;">0</span></a>
+      <button class="btn-menu-movil" aria-label="Abrir menú"><span class="icono-hamburguesa"><span></span><span></span><span></span></span></button>
+    </div>
+  </div>
+  <div class="buscador-flotante"><div class="container" style="display:flex;gap:.7rem;"><input type="search" placeholder="Buscar pijamas..."><button class="btn btn-primario btn-sm">Buscar</button></div></div>
+</header>
+<div class="overlay"></div>
+<aside class="menu-movil">
+  <button class="menu-movil__cierre" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <nav><a href="index.html">Inicio</a><a href="categoria.html?cat=mujer">Mujer</a><a href="categoria.html?cat=hombre">Hombre</a><a href="categoria.html?cat=ninos">Niños</a><a href="categoria.html?cat=ofertas">Ofertas</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></nav>
+  <a href="https://wa.me/573164075651" class="btn btn-whatsapp btn-bloque" style="margin-top:1.6rem;">Escríbenos por WhatsApp</a>
+</aside>
+<aside class="drawer">
+  <div class="drawer__cabecera"><h3>Tu carrito</h3><button data-accion="cerrar-carrito" class="icono-btn" aria-label="Cerrar carrito"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+  <div class="drawer__cuerpo" data-drawer="cuerpo"></div>
+  <div class="drawer__pie" data-drawer="pie" style="display:none;"><div class="fila-total"><span>Subtotal</span><span data-drawer="total">$0</span></div><a href="carrito.html" class="btn btn-secundario btn-bloque">Ver carrito</a><a href="checkout.html" class="btn btn-primario btn-bloque">Finalizar compra</a></div>
+</aside>
+
+<div class="container"><nav class="migas"><a href="index.html">Inicio</a><span>/</span><span class="actual">Contacto</span></nav></div>
+
+<section class="container seccion--comprimida" style="padding-top:0;">
+  <div class="banner-interior rv">
+    <span class="eyebrow">Hablemos</span>
+    <h1>Estamos aquí para ayudarte</h1>
+    <p>Escríbenos por el canal que prefieras, con gusto resolvemos tus dudas.</p>
+  </div>
+</section>
+
+<section class="container seccion" style="padding-top:0;">
+  <div class="layout-contacto">
+    <div class="rv">
+      <h2 class="titulo-seccion" style="margin-bottom:1.6rem;">Escríbenos</h2>
+      <form data-form-simulado data-mensaje-exito="¡Gracias por escribirnos! Te responderemos muy pronto 💌" style="background:var(--blanco-puro);padding:2rem;border-radius:var(--r-md);box-shadow:var(--sombra-sm);display:flex;flex-direction:column;gap:1.1rem;">
+        <div class="grupo-campo"><label for="c-nombre">Nombre</label><input id="c-nombre" required placeholder="Tu nombre completo"></div>
+        <div class="grupo-campo"><label for="c-correo">Correo electrónico</label><input id="c-correo" type="email" required placeholder="tu@correo.com"></div>
+        <div class="grupo-campo"><label for="c-mensaje">Mensaje</label><textarea id="c-mensaje" rows="5" required placeholder="Cuéntanos en qué te podemos ayudar..."></textarea></div>
+        <button class="btn btn-primario" type="submit">Enviar mensaje</button>
+      </form>
+    </div>
+    <div class="rv">
+      <h2 class="titulo-seccion" style="margin-bottom:1.6rem;">Información de contacto</h2>
+      <div class="tarjeta-info-contacto">
+        <div class="icono-circulo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg></div>
+        <div><h5>WhatsApp</h5><a href="https://wa.me/573164075651" target="_blank" rel="noopener">+57 316 407 5651</a></div>
+      </div>
+      <div class="tarjeta-info-contacto">
+        <div class="icono-circulo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z"/><path d="m4 6 8 7 8-7"/></svg></div>
+        <div><h5>Correo electrónico</h5><a href="mailto:hola@dulcessuenospijamas.com">hola@dulcessuenospijamas.com</a></div>
+      </div>
+      <div class="tarjeta-info-contacto">
+        <div class="icono-circulo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <div><h5>Horarios de atención</h5><p>Lun – Sáb: 8:00 am – 8:00 pm</p></div>
+      </div>
+      <div class="tarjeta-info-contacto">
+        <div class="icono-circulo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h5>Ubicación</h5><p>Cali, Valle del Cauca, Colombia</p></div>
+      </div>
+      <div class="redes" style="margin-top:1.4rem;">
+        <a href="#" aria-label="Facebook" style="background:var(--rosa-pastel-2);"><svg viewBox="0 0 24 24" fill="var(--azul-oscuro)"><path d="M13 22v-9h3l.5-4H13V6.5c0-1.15.32-1.94 2-1.94h1.6V1.1C16.3 1.03 15 .93 13.5.93 10.4.93 8.5 2.8 8.5 6.15V9H5v4h3.5v9Z"/></svg></a>
+        <a href="#" aria-label="Instagram" style="background:var(--rosa-pastel-2);"><svg viewBox="0 0 24 24" fill="none" stroke="var(--azul-oscuro)" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="TikTok" style="background:var(--rosa-pastel-2);"><svg viewBox="0 0 24 24" fill="var(--azul-oscuro)"><path d="M16 3c.5 2.6 2.2 4.3 5 4.6v3.1c-1.8 0-3.4-.6-5-1.6v6.6a5.7 5.7 0 1 1-5-5.7v3.2a2.6 2.6 0 1 0 2 2.5V3Z"/></svg></a>
+      </div>
+      <div class="mapa-embebido" style="margin-top:1.6rem;">
+        <iframe src="https://www.google.com/maps?q=Cali,Valle%20del%20Cauca,Colombia&output=embed" loading="lazy" title="Ubicación de Dulces Sueños Pijamas en Cali"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div><a href="index.html" class="logo">Dulces Sueños<span>Pijamas</span></a><p>Pijamas premium hechas para el descanso.</p></div>
+      <div><h4>Categorías</h4><ul><li><a href="categoria.html?cat=mujer">Mujer</a></li><li><a href="categoria.html?cat=hombre">Hombre</a></li><li><a href="categoria.html?cat=ninos">Niños</a></li></ul></div>
+      <div><h4>Políticas</h4><ul><li><a href="politicas.html#envios">Envíos</a></li><li><a href="politicas.html#cambios">Cambios</a></li></ul></div>
+      <div><h4>Contáctanos</h4><ul><li>WhatsApp: +57 316 407 5651</li><li>hola@dulcessuenospijamas.com</li></ul></div>
+    </div>
+    <div class="footer__inferior"><span>© 2026 Dulces Sueños Pijamas. Todos los derechos reservados.</span></div>
+  </div>
+</footer>
+
+<div class="flotantes">
+  <button class="volver-arriba" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg></button>
+  <a href="https://wa.me/573164075651" target="_blank" rel="noopener" class="wa-flotante" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg></a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

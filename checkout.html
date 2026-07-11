@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finalizar compra | Dulces Sueños Pijamas</title>
+<meta name="description" content="Completa tus datos de envío y elige tu método de pago para finalizar tu compra de forma segura.">
+<link rel="canonical" href="https://dulcessuenospijamas.com/checkout.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .confirmacion-pedido{ display:none; text-align:center; padding-block:6rem; }
+  .confirmacion-pedido.activo-confirmacion{ display:block; }
+  .confirmacion-pedido .icono-circulo{ width:84px;height:84px;border-radius:50%;background:var(--rosa-pastel-2);display:grid;place-items:center;margin:0 auto 1.6rem; }
+  .confirmacion-pedido svg{ width:38px;height:38px;color:var(--exito); }
+  #contenido-checkout.activo-confirmacion{ display:none; }
+</style>
+</head>
+<body>
+
+<div class="loader" aria-hidden="true"><div class="loader__hilo"></div></div>
+
+<header class="header">
+  <div class="container header__barra">
+    <a href="index.html" class="logo">Dulces Sueños<span>Pijamas</span></a>
+    <nav class="nav-principal" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a><a href="categoria.html?cat=mujer">Mujer</a><a href="categoria.html?cat=hombre">Hombre</a>
+      <a href="categoria.html?cat=ninos">Niños</a><a href="categoria.html?cat=ofertas">Ofertas</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="header__acciones">
+      <a href="carrito.html" class="icono-btn" aria-label="Carrito de compras"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="badge" data-contador="carrito" style="display:none;">0</span></a>
+      <button class="btn-menu-movil" aria-label="Abrir menú"><span class="icono-hamburguesa"><span></span><span></span><span></span></span></button>
+    </div>
+  </div>
+</header>
+<div class="overlay"></div>
+<aside class="menu-movil">
+  <button class="menu-movil__cierre" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <nav><a href="index.html">Inicio</a><a href="categoria.html?cat=mujer">Mujer</a><a href="carrito.html">Carrito</a><a href="contacto.html">Contacto</a></nav>
+</aside>
+
+<div class="container"><nav class="migas"><a href="index.html">Inicio</a><span>/</span><a href="carrito.html">Carrito</a><span>/</span><span class="actual">Finalizar compra</span></nav></div>
+
+<section class="container seccion" style="padding-top:0;">
+  <div id="contenido-checkout">
+    <h1 class="titulo-seccion" style="margin-bottom:2rem;">Finalizar <em>compra</em></h1>
+    <form class="layout-checkout" data-form-checkout>
+      <div>
+        <div class="paso-checkout">
+          <h3><span class="paso-num">1</span> Información de envío</h3>
+          <div class="rejilla-form">
+            <div class="grupo-campo"><label for="nombre">Nombre</label><input id="nombre" required placeholder="Tu nombre"></div>
+            <div class="grupo-campo"><label for="apellido">Apellido</label><input id="apellido" required placeholder="Tu apellido"></div>
+            <div class="grupo-campo"><label for="correo">Correo electrónico</label><input id="correo" type="email" required placeholder="tu@correo.com"></div>
+            <div class="grupo-campo"><label for="telefono">Teléfono / WhatsApp</label><input id="telefono" type="tel" required placeholder="300 000 0000"></div>
+          </div>
+          <div class="grupo-campo" style="margin-top:1.1rem;"><label for="direccion">Dirección</label><input id="direccion" required placeholder="Calle, número, barrio"></div>
+          <div class="rejilla-form" style="margin-top:1.1rem;">
+            <div class="grupo-campo"><label for="departamento">Departamento</label>
+              <select id="departamento"><option>Valle del Cauca</option><option>Cundinamarca</option><option>Antioquia</option><option>Atlántico</option><option>Otro</option></select>
+            </div>
+            <div class="grupo-campo"><label for="ciudad">Ciudad</label><input id="ciudad" required placeholder="Tu ciudad"></div>
+          </div>
+          <div class="grupo-campo" style="margin-top:1.1rem;"><label for="notas">Notas (opcional)</label><textarea id="notas" rows="3" placeholder="Referencias de entrega, instrucciones especiales..."></textarea></div>
+        </div>
+
+        <div class="paso-checkout">
+          <h3><span class="paso-num">2</span> Método de pago</h3>
+          <label class="metodo-pago seleccionado"><input type="radio" name="pago" checked> Pago contra entrega</label>
+          <label class="metodo-pago"><input type="radio" name="pago"> Transferencia bancaria</label>
+          <label class="metodo-pago"><input type="radio" name="pago"> Nequi</label>
+          <label class="metodo-pago"><input type="radio" name="pago"> Daviplata</label>
+          <label class="metodo-pago"><input type="radio" name="pago"> Tarjeta de crédito o débito</label>
+        </div>
+      </div>
+
+      <aside class="resumen-pedido">
+        <h3 style="margin-bottom:1.2rem;">Resumen del pedido</h3>
+        <div id="items-checkout"></div>
+        <div class="fila-resumen" style="margin-top:1rem;"><span>Subtotal</span><span data-resumen="subtotal">$0</span></div>
+        <div class="fila-resumen"><span>Envío</span><span data-resumen="envio">Gratis</span></div>
+        <div class="fila-resumen total"><span>Total</span><span data-resumen="total">$0</span></div>
+        <button class="btn btn-primario btn-bloque" type="submit" style="margin-top:1.2rem;">Finalizar pedido</button>
+        <p style="font-size:.78rem;color:var(--gris-medio);margin-top:.9rem;text-align:center;">Al confirmar, aceptas nuestras <a href="politicas.html#terminos" style="color:var(--rosado-viejo-d);">políticas y términos</a>.</p>
+      </aside>
+    </form>
+  </div>
+
+  <div class="confirmacion-pedido" data-confirmacion-pedido>
+    <div class="icono-circulo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+    <h2 class="titulo-seccion">¡Gracias por tu compra!</h2>
+    <p class="parrafo-lead centrado" style="margin-top:1rem;">Hemos recibido tu pedido y te contactaremos por WhatsApp para confirmar los detalles de envío.</p>
+    <a href="index.html" class="btn btn-primario" style="margin-top:2rem;">Volver al inicio</a>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('.metodo-pago').forEach(m => m.addEventListener('click', () => {
+    document.querySelectorAll('.metodo-pago').forEach(o => o.classList.remove('seleccionado'));
+    m.classList.add('seleccionado');
+    m.querySelector('input').checked = true;
+  }));
+</script>
+<script src="js/main.js"></script>
+<script>
+  function formatoCOP(v){ return '$' + Math.round(v).toLocaleString('es-CO'); }
+  (function(){
+    const carrito = window.leerCarrito ? window.leerCarrito() : [];
+    const cont = document.getElementById('items-checkout');
+    cont.innerHTML = carrito.length ? carrito.map(p => `
+      <div class="item-resumen-checkout"><span>${p.nombre} × ${p.cant}</span><span>${formatoCOP(p.precio*p.cant)}</span></div>
+    `).join('') : '<p style="color:var(--gris-medio);font-size:.9rem;">Tu carrito está vacío.</p>';
+    window.renderCarritoPagina && window.renderCarritoPagina();
+  })();
+</script>
+</body>
+</html>

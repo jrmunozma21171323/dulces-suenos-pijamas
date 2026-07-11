@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="titulo-pagina">Producto | Dulces Sueños Pijamas</title>
+<meta name="description" content="Descubre los detalles de nuestros pijamas: tallas, colores, materiales y opiniones de clientas.">
+<link rel="canonical" href="https://dulcessuenospijamas.com/producto.html">
+<meta property="og:type" content="product">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="loader" aria-hidden="true"><div class="loader__hilo"></div></div>
+
+<header class="header">
+  <div class="container header__barra">
+    <a href="index.html" class="logo">Dulces Sueños<span>Pijamas</span></a>
+    <nav class="nav-principal" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="categoria.html?cat=mujer">Mujer</a>
+      <a href="categoria.html?cat=hombre">Hombre</a>
+      <a href="categoria.html?cat=ninos">Niños</a>
+      <a href="categoria.html?cat=ofertas">Ofertas</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="header__acciones">
+      <button class="icono-btn" data-accion="buscar" aria-label="Buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <a href="wishlist.html" class="icono-btn" aria-label="Lista de deseos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg><span class="badge" data-contador="wishlist" style="display:none;">0</span></a>
+      <a href="#" class="icono-btn" data-accion="abrir-carrito" aria-label="Carrito de compras"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="badge" data-contador="carrito" style="display:none;">0</span></a>
+      <button class="btn-menu-movil" aria-label="Abrir menú"><span class="icono-hamburguesa"><span></span><span></span><span></span></span></button>
+    </div>
+  </div>
+  <div class="buscador-flotante"><div class="container" style="display:flex;gap:.7rem;"><input type="search" placeholder="Buscar pijamas..."><button class="btn btn-primario btn-sm">Buscar</button></div></div>
+</header>
+<div class="overlay"></div>
+<aside class="menu-movil">
+  <button class="menu-movil__cierre" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <nav>
+    <a href="index.html">Inicio</a><a href="categoria.html?cat=mujer">Mujer</a><a href="categoria.html?cat=hombre">Hombre</a>
+    <a href="categoria.html?cat=ninos">Niños</a><a href="categoria.html?cat=ofertas">Ofertas</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a>
+  </nav>
+  <a href="https://wa.me/573164075651" class="btn btn-whatsapp btn-bloque" style="margin-top:1.6rem;">Escríbenos por WhatsApp</a>
+</aside>
+<aside class="drawer">
+  <div class="drawer__cabecera"><h3>Tu carrito</h3><button data-accion="cerrar-carrito" class="icono-btn" aria-label="Cerrar carrito"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+  <div class="drawer__cuerpo" data-drawer="cuerpo"></div>
+  <div class="drawer__pie" data-drawer="pie" style="display:none;">
+    <div class="fila-total"><span>Subtotal</span><span data-drawer="total">$0</span></div>
+    <a href="carrito.html" class="btn btn-secundario btn-bloque">Ver carrito</a>
+    <a href="checkout.html" class="btn btn-primario btn-bloque">Finalizar compra</a>
+  </div>
+</aside>
+
+<div class="container">
+  <nav class="migas" aria-label="Ruta de navegación">
+    <a href="index.html">Inicio</a><span>/</span><a id="miga-cat" href="#">Mujer</a><span>/</span><span class="actual" id="miga-nombre">Producto</span>
+  </nav>
+</div>
+
+<section class="container seccion--comprimida" style="padding-top:0;">
+  <div class="layout-producto">
+    <div class="galeria-producto">
+      <div class="galeria-miniaturas" id="miniaturas"></div>
+      <div class="galeria-principal"><img id="imagen-principal" src="" alt=""></div>
+    </div>
+    <div class="info-producto">
+      <span class="marca">Dulces Sueños Pijamas</span>
+      <h1 id="producto-nombre">Nombre del producto</h1>
+      <div style="display:flex;align-items:center;gap:.8rem;margin-top:.6rem;">
+        <div class="estrellas" id="producto-estrellas">★★★★★</div>
+        <span style="font-size:.85rem;color:var(--gris-medio);" id="producto-resenas">(0 reseñas)</span>
+      </div>
+      <div class="precio-producto">
+        <span class="precio-actual" id="producto-precio">$0</span>
+        <span class="precio-anterior" id="producto-anterior"></span>
+        <span class="etiqueta-descuento" id="producto-descuento" style="position:static;"></span>
+      </div>
+      <span class="stock-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg> En stock — listo para enviar</span>
+      <p style="font-size:.82rem;color:var(--gris-medio);margin-top:.5rem;">SKU: <span id="producto-sku">DS-0000</span></p>
+
+      <div class="bloque-producto">
+        <div class="selector-titulo"><span>Color</span><span id="color-seleccionado"></span></div>
+        <div class="fila-colores" id="colores-producto"></div>
+      </div>
+
+      <div class="bloque-producto">
+        <div class="selector-titulo"><span>Talla</span><a href="#guia-tallas" style="color:var(--rosado-viejo-d);font-weight:600;" onclick="document.querySelector('[data-tab=\'guia\']').click()">Guía de tallas</a></div>
+        <div class="fila-tallas" id="tallas-producto"></div>
+      </div>
+
+      <div class="bloque-producto">
+        <div class="selector-titulo"><span>Cantidad</span></div>
+        <div class="contador" data-stepper style="width:fit-content;">
+          <button data-paso="menos" type="button">−</button>
+          <input data-cantidad-input type="number" value="1" min="1" style="width:34px;text-align:center;border:none;background:none;">
+          <button data-paso="mas" type="button">+</button>
+        </div>
+      </div>
+
+      <div class="fila-cantidad-cta">
+        <button class="btn btn-primario" id="btn-agregar-carrito">Agregar al carrito</button>
+        <a href="checkout.html" class="btn btn-secundario" id="btn-comprar-ahora">Comprar ahora</a>
+      </div>
+      <div class="fila-cantidad-cta">
+        <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp btn-bloque" id="btn-wa-producto">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg> Comprar por WhatsApp
+        </a>
+        <button class="btn btn-ghost" id="btn-wishlist-producto" style="flex:none;width:52px;padding:0;" aria-label="Agregar a lista de deseos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+        </button>
+      </div>
+
+      <div style="display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.8rem;border-top:1px solid var(--gris-claro);">
+        <span style="display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--gris-medio);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8Z"/></svg> Envíos nacionales</span>
+        <span style="display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--gris-medio);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg> Cambios en 15 días</span>
+        <span style="display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--gris-medio);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 11h20"/></svg> Pago contra entrega</span>
+      </div>
+
+      <div class="tabs-producto">
+        <button class="tab-btn activo" data-tab="descripcion">Descripción</button>
+        <button class="tab-btn" data-tab="caracteristicas">Características</button>
+        <button class="tab-btn" data-tab="guia">Guía de tallas</button>
+        <button class="tab-btn" data-tab="opiniones">Opiniones</button>
+      </div>
+      <div id="descripcion" class="tab-panel activo"><p id="producto-descripcion-texto">Cargando descripción...</p></div>
+      <div id="caracteristicas" class="tab-panel">
+        <ul style="display:flex;flex-direction:column;gap:.7rem;color:var(--azul-oscuro);">
+          <li>✔ Material: <span id="producto-material">—</span></li>
+          <li>✔ Cuidado: lavado a mano o ciclo delicado, no usar blanqueador</li>
+          <li>✔ Elaborado con costuras reforzadas para mayor durabilidad</li>
+          <li>✔ Empaque especial listo para regalo</li>
+        </ul>
+      </div>
+      <div id="guia" class="tab-panel">
+        <table style="width:100%;border-collapse:collapse;">
+          <thead><tr style="text-align:left;color:var(--gris-medio);font-size:.82rem;"><th>Talla</th><th>Busto (cm)</th><th>Cintura (cm)</th><th>Cadera (cm)</th></tr></thead>
+          <tbody style="font-size:.9rem;">
+            <tr><td>S</td><td>82–86</td><td>62–66</td><td>90–94</td></tr>
+            <tr><td>M</td><td>87–91</td><td>67–71</td><td>95–99</td></tr>
+            <tr><td>L</td><td>92–97</td><td>72–77</td><td>100–105</td></tr>
+            <tr><td>XL</td><td>98–103</td><td>78–83</td><td>106–111</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="opiniones" class="tab-panel">
+        <div class="resena">
+          <img src="https://loremflickr.com/100/100/woman,portrait/all?lock=210" alt="">
+          <div><h5 style="font-weight:600;">Daniela T.</h5><div class="estrellas">★★★★★</div><p style="margin-top:.4rem;color:var(--gris-medio);">La tela es tan suave que ya la pedí en dos colores más.</p></div>
+        </div>
+        <div class="resena">
+          <img src="https://loremflickr.com/100/100/woman,face/all?lock=211" alt="">
+          <div><h5 style="font-weight:600;">Isabela C.</h5><div class="estrellas">★★★★★</div><p style="margin-top:.4rem;color:var(--gris-medio);">Llegó antes de lo esperado y la calidad superó mis expectativas.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container seccion" style="padding-top:0;">
+  <div class="cabecera-seccion rv"><div><span class="eyebrow">También te puede gustar</span><h2 class="titulo-seccion">Productos <em>relacionados</em></h2></div></div>
+  <div class="grid-productos" id="grid-relacionados"></div>
+</section>
+
+<section class="container seccion--comprimida" id="seccion-recientes" style="display:none;">
+  <div class="cabecera-seccion rv"><div><span class="eyebrow">Tu historial</span><h2 class="titulo-seccion">Vistos <em>recientemente</em></h2></div></div>
+  <div class="grid-productos" id="grid-recientes"></div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div><a href="index.html" class="logo">Dulces Sueños<span>Pijamas</span></a><p>Pijamas premium hechas para el descanso. Comodidad, suavidad y elegancia en cada prenda.</p>
+        <div class="redes">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-9h3l.5-4H13V6.5c0-1.15.32-1.94 2-1.94h1.6V1.1C16.3 1.03 15 .93 13.5.93 10.4.93 8.5 2.8 8.5 6.15V9H5v4h3.5v9Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.5 2.6 2.2 4.3 5 4.6v3.1c-1.8 0-3.4-.6-5-1.6v6.6a5.7 5.7 0 1 1-5-5.7v3.2a2.6 2.6 0 1 0 2 2.5V3Z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Categorías</h4><ul><li><a href="categoria.html?cat=mujer">Mujer</a></li><li><a href="categoria.html?cat=hombre">Hombre</a></li><li><a href="categoria.html?cat=ninos">Niños</a></li><li><a href="categoria.html?cat=ofertas">Ofertas</a></li></ul></div>
+      <div><h4>Políticas</h4><ul><li><a href="politicas.html#envios">Envíos</a></li><li><a href="politicas.html#cambios">Cambios y devoluciones</a></li><li><a href="politicas.html#privacidad">Privacidad</a></li><li><a href="faq.html">Preguntas frecuentes</a></li></ul></div>
+      <div><h4>Contáctanos</h4><ul><li>WhatsApp: +57 316 407 5651</li><li>hola@dulcessuenospijamas.com</li><li>Cali, Valle del Cauca, Colombia</li></ul></div>
+    </div>
+    <div class="footer__inferior"><span>© 2026 Dulces Sueños Pijamas. Todos los derechos reservados.</span>
+      <div class="metodos-pago"><span>Nequi</span><span>Daviplata</span><span>Transferencia</span><span>Contra entrega</span><span>Tarjeta</span></div>
+    </div>
+  </div>
+</footer>
+
+<div class="flotantes">
+  <button class="volver-arriba" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg></button>
+  <a href="https://wa.me/573164075651" target="_blank" rel="noopener" class="wa-flotante" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg></a>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/productos.js"></script>
+<script>
+(function(){
+  const parametros = new URLSearchParams(location.search);
+  const id = parametros.get('id') || window.PRODUCTOS[0].id;
+  const p = window.PRODUCTOS.find(x => x.id === id) || window.PRODUCTOS[0];
+  const nombreCat = { mujer:'Mujer', hombre:'Hombre', ninos:'Niños' }[p.categoria] || 'Mujer';
+  const imgUrl = (lock) => `https://loremflickr.com/700/900/pajama,${p.categoria === 'ninos' ? 'kids' : p.categoria}/all?lock=${lock}`;
+
+  document.title = `${p.nombre} | Dulces Sueños Pijamas`;
+  document.getElementById('miga-cat').textContent = nombreCat;
+  document.getElementById('miga-cat').href = `categoria.html?cat=${p.categoria}`;
+  document.getElementById('miga-nombre').textContent = p.nombre;
+  document.getElementById('producto-nombre').textContent = p.nombre;
+  document.getElementById('producto-resenas').textContent = `(${p.resenas} reseñas)`;
+  document.getElementById('producto-estrellas').textContent = '★'.repeat(Math.round(p.calif)) + '☆'.repeat(5-Math.round(p.calif));
+  document.getElementById('producto-precio').textContent = formatoCOP(p.precio);
+  document.getElementById('producto-sku').textContent = `DS-${p.id.toUpperCase()}`;
+  document.getElementById('producto-descripcion-texto').textContent = p.descripcion;
+  document.getElementById('producto-material').textContent = p.material;
+  document.getElementById('btn-wa-producto').href = `https://wa.me/573164075651?text=${encodeURIComponent('Hola, me interesa el '+p.nombre+' ¿me ayudas con la compra?')}`;
+  if (p.anterior) {
+    document.getElementById('producto-anterior').textContent = formatoCOP(p.anterior);
+    document.getElementById('producto-descuento').textContent = `-${Math.round(100-(p.precio/p.anterior)*100)}%`;
+  }
+
+  const locks = [p.lock, p.hoverLock, p.lock+1000, p.hoverLock+1000];
+  document.getElementById('imagen-principal').src = imgUrl(locks[0]);
+  document.getElementById('imagen-principal').alt = p.nombre;
+  document.getElementById('miniaturas').innerHTML = locks.map((l,i) => `<img src="${imgUrl(l)}" class="${i===0?'activa':''}" alt="Vista ${i+1} de ${p.nombre}">`).join('');
+
+  document.getElementById('colores-producto').innerHTML = p.colores.map((c,i) => `<span class="chip-color ${i===0?'activo':''}" data-color="Color ${i+1}" style="background:${c};"></span>`).join('');
+  document.getElementById('tallas-producto').innerHTML = p.tallas.map((t,i) => `<span class="talla ${i===0?'activa':''}">${t}</span>`).join('');
+  document.querySelectorAll('.talla').forEach(t => t.addEventListener('click', function(){ document.querySelectorAll('.talla').forEach(o=>o.classList.remove('activa')); this.classList.add('activa'); }));
+  document.querySelectorAll('.chip-color').forEach(c => c.addEventListener('click', function(){ document.querySelectorAll('.chip-color').forEach(o=>o.classList.remove('activo')); this.classList.add('activo'); }));
+  document.querySelectorAll('.galeria-miniaturas img').forEach(mini => mini.addEventListener('click', () => {
+    document.getElementById('imagen-principal').src = mini.src;
+    document.querySelectorAll('.galeria-miniaturas img').forEach(m=>m.classList.remove('activa'));
+    mini.classList.add('activa');
+  }));
+
+  const datosProd = { id:p.id, nombre:p.nombre, precio:p.precio, img:imgUrl(p.lock) };
+  document.getElementById('btn-agregar-carrito').dataset.agregarCarrito = JSON.stringify(datosProd);
+  document.getElementById('btn-wishlist-producto').dataset.wishlist = JSON.stringify(datosProd);
+
+  const relacionados = window.PRODUCTOS.filter(x => x.categoria === p.categoria && x.id !== p.id).slice(0,4);
+  document.getElementById('grid-relacionados').innerHTML = relacionados.map(window.tarjetaProductoHTML).join('');
+
+  // Vistos recientemente
+  let vistos = JSON.parse(localStorage.getItem('ds_recientes') || '[]').filter(x => x !== p.id);
+  vistos.unshift(p.id);
+  vistos = vistos.slice(0,4);
+  localStorage.setItem('ds_recientes', JSON.stringify(vistos));
+  const otrosVistos = vistos.filter(v => v !== p.id).map(v => window.PRODUCTOS.find(x => x.id === v)).filter(Boolean);
+  if (otrosVistos.length) {
+    document.getElementById('seccion-recientes').style.display = 'block';
+    document.getElementById('grid-recientes').innerHTML = otrosVistos.map(window.tarjetaProductoHTML).join('');
+  }
+})();
+</script>
+<script>
+  // Los data-attributes de los botones se ligan tras poblar el DOM
+  document.addEventListener('DOMContentLoaded', () => {});
+</script>
+</body>
+</html>
